@@ -27,11 +27,15 @@ class Lsty < Formula
 
   def install
     bin.install "lsty"
+    generate_completions_from_executable(bin/"lsty", "completions")
     doc.install Dir["THIRD-PARTY-LICENSES*"]
   end
 
   test do
     assert_match version.to_s, shell_output("#{bin}/lsty --version")
+    assert_path_exists bash_completion/"lsty"
+    assert_path_exists zsh_completion/"_lsty"
+    assert_path_exists fish_completion/"lsty.fish"
     (testpath/"todo.txt").write ""
     system bin/"lsty", "--no-config", "--file", "todo.txt", "add", "Brewed +lsty", "--human"
     assert_match "Brewed +lsty", (testpath/"todo.txt").read
