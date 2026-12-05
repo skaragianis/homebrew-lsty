@@ -5,23 +5,23 @@ class Lsty < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/skaragianis/lsty/releases/download/v0.11.0/lsty-v0.11.0-aarch64-apple-darwin.tar.gz"
-      sha256 "4b6456e43d7b858de0086b249d9b54197d5f3f9a96c9c6b509e714d470427524"
+      url "https://github.com/skaragianis/lsty/releases/download/v0.12.0/lsty-v0.12.0-aarch64-apple-darwin.tar.gz"
+      sha256 "b4e805bdf092364ee66ab3969a9e247c099fa6342fcaecee19dea42a2b0f7704"
     end
     on_intel do
-      url "https://github.com/skaragianis/lsty/releases/download/v0.11.0/lsty-v0.11.0-x86_64-apple-darwin.tar.gz"
-      sha256 "8d4d9ad2e81d85eeccc3eec9bb51006cf20ae21e30e309636048495f286d8881"
+      url "https://github.com/skaragianis/lsty/releases/download/v0.12.0/lsty-v0.12.0-x86_64-apple-darwin.tar.gz"
+      sha256 "a59edc883298c8b1eaa5a3a86489ffbeeb5c5eb388020d1c4d24c383fb9178db"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/skaragianis/lsty/releases/download/v0.11.0/lsty-v0.11.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "3478381fd4da85a3950066c67d018230d1db543b47d6489570fd54dc06f374ee"
+      url "https://github.com/skaragianis/lsty/releases/download/v0.12.0/lsty-v0.12.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "43c94e7df19988d66734370b357456e9ec395fcde6f0cde45b7ebcc5b889b3c0"
     end
     on_intel do
-      url "https://github.com/skaragianis/lsty/releases/download/v0.11.0/lsty-v0.11.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "69b4bc4c328539798218d2d87eb2db2f1cda78c947f4b9e701d4fa8cb5ae53f7"
+      url "https://github.com/skaragianis/lsty/releases/download/v0.12.0/lsty-v0.12.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "24e12fef1bb614588896af081796e05ce17fa6707ffca3d207ef4523b735be8f"
     end
   end
 
